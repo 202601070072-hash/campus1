@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAMPUSLY — Discover. Connect. Experience Campus Life.</title>
+    <meta
+      name="description"
+      content="CAMPUSLY is a premium 3D campus event discovery, club hub, student calendar, and notice board platform."
+    />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%237654E8'/%3E%3Cstop offset='100%25' stop-color='%2355C9E8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Cpath d='M32 14l4.5 13.5L50 32l-13.5 4.5L32 50l-4.5-13.5L14 32l13.5-4.5z' fill='%23FFFFFF'/%3E%3C/svg%3E"
+    />
+
+    <!-- Typography: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="./src/styles/main.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- React 18 & Babel Standalone -->
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.production.min.js"
+    ></script>
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"
+    ></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+    <!-- Data -->
+    <script src="./src/data/events.js"></script>
+    <script src="./src/data/branches.js"></script>
+
+    <!-- Reusable React Components & Helpers -->
+    <script type="text/babel" src="./src/components/Icon.jsx"></script>
+    <script type="text/babel" src="./src/components/SmartImage.jsx"></script>
+    <script type="text/babel" src="./src/components/TiltCard.jsx"></script>
+    <script type="text/babel" src="./src/components/Navbar.jsx"></script>
+    <script type="text/babel" src="./src/components/Hero.jsx"></script>
+    <script type="text/babel" src="./src/components/QuickLinks.jsx"></script>
+    <script type="text/babel" src="./src/components/FeaturedEvent.jsx"></script>
+    <script type="text/babel" src="./src/components/FilterBar.jsx"></script>
+    <script type="text/babel" src="./src/components/EventCard.jsx"></script>
+    <script type="text/babel" src="./src/components/BranchEventsSection.jsx"></script>
+    <script type="text/babel" src="./src/components/SavedEventsSection.jsx"></script>
+    <script type="text/babel" src="./src/components/StudentCalendar.jsx"></script>
+    <script type="text/babel" src="./src/components/NoticeBoard.jsx"></script>
+    <script type="text/babel" src="./src/components/ClubsSection.jsx"></script>
+    <script type="text/babel" src="./src/components/AboutSection.jsx"></script>
+    <script type="text/babel" src="./src/components/Footer.jsx"></script>
+    <script type="text/babel" src="./src/components/EventModal.jsx"></script>
+    <script type="text/babel" src="./src/components/ClubModal.jsx"></script>
+
+    <!-- App & Mount -->
+    <script type="text/babel" src="./src/App.jsx"></script>
+    <script type="text/babel" src="./src/main.jsx"></script>
+  </body>
+</html>
